@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recipe Finder</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Recipe Finder</h1>
+
+    <section class="search-section">
+      <form onsubmit="event.preventDefault(); getRecipes();">
+        <input type="text" id="ingredients" placeholder="Enter ingredients..." required>
+
+        <label for="diet">Diet:</label>
+        <select id="diet">
+          <option value="">Any</option>
+          <option value="vegetarian">Vegetarian</option>
+          <option value="vegan">Vegan</option>
+        </select>
+
+        <label for="cuisine">Cuisine:</label>
+        <select id="cuisine">
+          <option value="">Any</option>
+          <option value="italian">Italian</option>
+          <option value="mexican">Mexican</option>
+          <option value="indian">Indian</option>
+        </select>
+
+        <button type="submit">Find Recipes</button>
+      </form>
+    </section>
+
+    <section class="recipes-section">
+      <h2>Recipes</h2>
+      <div id="recipe-results" class="recipe-list"></div>
+    </section>
+
+    <section class="details-section">
+      <h2>Recipe Details</h2>
+      <div id="recipe-details"></div>
+    </section>
+
+    <section class="saved-section">
+      <h2>Saved Recipes</h2>
+      <div id="saved-recipes"></div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

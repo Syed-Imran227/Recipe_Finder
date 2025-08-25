@@ -1,0 +1,98 @@
+/* Background Image */
+body {
+  background: url('https://wallpapers.com/images/hd/food-4k-1pf6px6ryqfjtnyr.jpg') no-repeat center center fixed;
+  background-size: cover;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: white;
+}
+
+/* Container */
+.container {
+  text-align: left;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.7); /* Dark overlay for readability */
+  max-width: 900px;
+  margin: 30px auto;
+  border-radius: 10px;
+}
+
+/* Heading */
+h1 {
+  color: #ffcc00;
+}
+
+/* Form Styling */
+.search-section form {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 15px;
+  border-radius: 10px;
+}
+
+/* Inputs & Select */
+input, select {
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: none;
+}
+
+/* Button */
+button {
+  background: rgb(0, 0, 0);
+  color: rgb(255, 255, 255);
+  padding: 10px 15px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: rgb(0, 0, 0);
+  color: rgb(255, 255, 255);
+}
+
+/* Recipe List */
+.recipe-list, #saved-recipes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.recipe-list div, #saved-recipes div {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 15px;
+  border-radius: 10px;
+}
+.recipe-card img, 
+.details-card img {
+  display: block;
+  margin: 0 auto; /* Centers the image */
+  max-width: 100%; /* Ensures responsiveness */
+  border-radius: 10px; /* Optional: Makes the image look nice */
+}
+.youtube-btn {
+  display: flex;
+  align-items: center;
+  background-color: #ffffff;
+  color: rgb(0, 0, 0);
+  border: none;
+  padding: 8px 12px;
+  font-size: 14px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.youtube-btn img {
+  width: 20px; /* Adjust size */
+  height: auto;
+  margin-right: 8px;
+}
