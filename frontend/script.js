@@ -1,4 +1,4 @@
-const API_KEY = "861ab62f0f3e40f39580a71e35dbcfca"; // Replace with your Spoonacular API key
+const API_KEY = ""; // Replace with your Spoonacular API key
 const BACKEND_URL = "http://localhost:5000";  // Adjust if your backend is hosted elsewhere
 
 // Fetch recipes using the complexSearch endpoint based on ingredients and filters
